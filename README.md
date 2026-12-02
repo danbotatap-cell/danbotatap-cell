@@ -1,15 +1,12 @@
-<div align="center">
-<picture><source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg"><img src="assets/hero-dark.svg" width="100%" alt="Danial — Backend Developer"></picture>
-</div>
+<div align="center"><img src="assets/galaxy-banner.gif" width="100%" alt="Danial — Web Development — Taraz, Kazakhstan"></div>
 
-## 🪐 Tech stack
+## 🪐 Tech stack & learning roadmap
 
-<picture><source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg"><img src="assets/stack-dark.svg" width="100%" alt="TypeScript, JavaScript, Node.js, Express, PostgreSQL, Prisma, Docker, Git"></picture>
+<img src="assets/stack.gif" width="100%" alt="TypeScript, JavaScript, Node.js, Express.js, Prisma, PostgreSQL, Docker, Redis &amp; Caching, ESLint &amp; Code Quality, Git, Authentication &amp; Authorization, Backend Security, Backend Testing, Clean Code &amp; Architecture, CI/CD, Deployment">
 
-## 📡 Let’s connect
+## Let's connect
 
-<a href="https://t.me/dddaniyal"><picture><source media="(prefers-color-scheme: light)" srcset="assets/telegram-light.svg"><img src="assets/telegram-dark.svg" width="100%" alt="Telegram @dddaniyal"></picture></a>
+<a href="https://t.me/dddaniyal"><img src="assets/telegram.gif" width="100%" alt="Telegram @dddaniyal"></a>
 
-<br>
 
-<picture><source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg"><img src="assets/footer-dark.svg" width="100%" alt="Keep exploring"></picture>
+<a href="mailto:danbotatap@gmail.com"><img src="assets/email.gif" width="100%" alt="Email danbotatap@gmail.com"></a>
