@@ -1,11 +1,12 @@
-![Danial — Web Development — Taraz, Kazakhstan](./assets/galaxy-banner.gif)
+
+![Danial](./galaxy-banner.gif)
 
 ## 🪐 Tech stack & learning roadmap
 
-![Tech stack and learning roadmap](./assets/stack.gif)
+![Tech Stack](./stack.gif)
 
 ## Let's connect
 
-[![Telegram @dddaniyal](./assets/telegram.gif)](https://t.me/dddaniyal)
+[![Telegram](./telegram.gif)](https://t.me/dddaniyal)
 
-[![Email danbotatap@gmail.com](./assets/email.gif)](mailto:danbotatap@gmail.com)
+[![Email](./email.gif)](mailto:danbotatap@gmail.com)
