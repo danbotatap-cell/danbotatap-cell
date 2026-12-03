@@ -1,7 +1,7 @@
 
 ![Danial](./galaxy-banner.gif)
 
-## 🪐 Tech stack & learning roadmap
+##  Tech stack & learning roadmap
 
 ![Tech Stack](./stack.gif)
 
